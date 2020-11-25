@@ -50,7 +50,12 @@ peab?
   * Projektihaldus
     * Kliendihaldus
     * Töötajatehaldus
+    * Uue projekti loomine
+      * Kasutaja: Projektijuht
+      * Kirjeldus: 1.Sisesta nimi 2.Töötajate lisamine 
   * Tundide kinnitamine
+
+
 
 
 
