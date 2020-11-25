@@ -1,6 +1,7 @@
 Welcome to the TarkvaraanalyysTA20 wiki!
 
-1) Mida süsteemis tegema peab?
+1) Mida süsteemis tegema 
+peab?
 * Palgaarvestus
 * Statistika
   * Statistikametile
@@ -19,6 +20,7 @@ Welcome to the TarkvaraanalyysTA20 wiki!
 * Tarkvaraarendaja (laiemalt) - raporteerijad
 * Personalitöötaja - andmete kasutaja
 * Ettevõtte juht - andmete kasutaja
+* Süsteemne kasutaja
 
 3) Mis on kasutajate vajadused ja mida nad tahavad näha/sisestada?
 * Raporteerija (tarkvaraarendaja)
@@ -40,7 +42,15 @@ Welcome to the TarkvaraanalyysTA20 wiki!
     * inimeste põhine
     * projekti põhine
     * töötajate puhkus 
-    *
+4) Kasutuslood
+  * Tundide raporteerimine
+    * Kasutajad
+  * Puhkused
+  * Aruandlus
+  * Projektihaldus
+    * Kliendihaldus
+    * Töötajatehaldus
+  * Tundide kinnitamine
 
 
 
