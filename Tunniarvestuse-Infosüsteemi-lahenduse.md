@@ -56,6 +56,7 @@ peab?
   * Tundide kinnitamine
 
   ![Kasutajalugude loomise skeem:](https://github.com/PriitPuppart/TarkvaraanalyysTA20/blob/main/Use_cases.jpg)
+  ![Tundide raporteerimise Use Case näide:](https://github.com/PriitPuppart/TarkvaraanalyysTA20/blob/main/Use_Case_Reporting_Example.jpg)
 
 
 
