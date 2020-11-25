@@ -52,7 +52,7 @@ peab?
     * Töötajatehaldus
     * Uue projekti loomine
       * Kasutaja: Projektijuht
-      * Kirjeldus: 1.Sisesta nimi 2.Töötajate lisamine 
+      * Kirjeldus: 1.Sisesta nimi 2.Töötajate lisamine 3.Tegevused 4.Kliendi andmed
   * Tundide kinnitamine
 
   ![Kasutajalugude loomise skeem:](https://github.com/PriitPuppart/TarkvaraanalyysTA20/blob/main/Use_cases.jpg)
