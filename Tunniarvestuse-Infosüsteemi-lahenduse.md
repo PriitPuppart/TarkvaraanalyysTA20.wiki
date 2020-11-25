@@ -58,7 +58,17 @@ peab?
   ![Kasutajalugude loomise skeem:](https://github.com/PriitPuppart/TarkvaraanalyysTA20/blob/main/Use_cases.jpg)
   ![Tundide raporteerimise Use Case näide:](https://github.com/PriitPuppart/TarkvaraanalyysTA20/blob/main/Use_Case_Reporting_Example.jpg)
 
-
+5) Andmemudelid
+* eraldi blokid eraldi andmevajaduste kaaridistamisega ja omavahelise ühildamisega
+  * Tunnid
+  * Projektid
+  * Projekti tegevused (lingitud TUNNID ja PROJEKTID tabelisse)
+  * Töötajad
+  * Töötajate tegevused (lingitud TUNNID ja PROJEKTID ja PUHKUSED tabelitesse)
+  * Puhkused
+![Andmeanalüüs_1](https://github.com/PriitPuppart/TarkvaraanalyysTA20/blob/main/Data_Modelling_example_Page_1.jpg)
+![Andmeanalüüs_2](https://github.com/PriitPuppart/TarkvaraanalyysTA20/blob/main/Data_Modelling_example_Page_2.jpg)
+![Ühikud](https://github.com/PriitPuppart/TarkvaraanalyysTA20/blob/main/Data_Modelling_example_Page_3.jpg)
 
 
 
