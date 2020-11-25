@@ -55,6 +55,8 @@ peab?
       * Kirjeldus: 1.Sisesta nimi 2.Töötajate lisamine 
   * Tundide kinnitamine
 
+  ![Kasutajalugude loomise skeem:](https://github.com/PriitPuppart/TarkvaraanalyysTA20/blob/main/Use_cases.jpg)
+
 
 
 
