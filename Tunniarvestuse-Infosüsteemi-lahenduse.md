@@ -8,16 +8,16 @@ Welcome to the TarkvaraanalyysTA20 wiki!
   * Raportid
 * Arvete koostmine
 * Puhkuste arvestus
-* Projektide ja klientide arvstus eraldi
+* Projektide ja klientide arvestus eraldi
 
 
 (NB: Raporteerimine toimub tagant järele)
 
 2) Kasutajad: 
 * Raamatupidajad/ Finantsjuht - andmete kasutaja
-* Projektijuhid - anddmete kasutaja
+* Projektijuhid - andmete kasutaja
 * Tarkvaraarendaja (laiemalt) - raporteerijad
-* Personalitöötaja - andmete kasutaj
+* Personalitöötaja - andmete kasutaja
 * Ettevõtte juht - andmete kasutaja
 
 3) Mis on kasutajate vajadused ja mida nad tahavad näha/sisestada?
@@ -34,7 +34,14 @@ Welcome to the TarkvaraanalyysTA20 wiki!
     * Projekti põhine vaade
     * Kokkuvõttee analüüs
     * Raporteerimiste parandused/ tundide kinnitamine (lukustamine - arve koostamiseks sisend)
-    * 
+ * Raamatupidaja/ Finantsjuht
+  * Vajadus näha: 
+    * arveinfo 
+    * inimeste põhine
+    * projekti põhine
+    * töötajate puhkus 
+    *
+
 
 
 
